@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "CheckAutOccasion",
+    "slug": "checkautoccasion",
+    "scheme": "checkautoccasion",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "ios": { "bundleIdentifier": "com.checkautoccasion.app" },
+    "android": { "package": "com.checkautoccasion.app" }
+  }
+}
